@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T15:31:31 IST" name="Default suite" finished-at="2025-12-04T15:31:43 IST" duration-ms="11371">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T15:31:31 IST" name="Default test" finished-at="2025-12-04T15:31:43 IST" duration-ms="11371">
+      <class name="Testcases.s4_loginPage_Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Testcases.s4_loginPage_Test@368f2016]" started-at="2025-12-04T15:31:31 IST" name="setUp" finished-at="2025-12-04T15:31:42 IST" duration-ms="10445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginTest1()[pri:1, instance:Testcases.s4_loginPage_Test@368f2016]" started-at="2025-12-04T15:31:42 IST" name="validLoginTest1" finished-at="2025-12-04T15:31:43 IST" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest1 -->
+      </class> <!-- Testcases.s4_loginPage_Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
